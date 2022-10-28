@@ -1,10 +1,10 @@
 Welcome to the Java-Apps wiki!
 
-# CW1 Assessment: Testing by Student Name
+# CW1 Assessment: Testing by Chi Ho Lau
 
 ## Introduction
 This wiki page can be copied and used as a template for the testing evidence required for the first CO452 Assessment 2022.
-Please make sure it has ypur name at the top, and alter any of the content below.
+Please make sure it has your name at the top, and alter any of the content below.
 Please remember if you do not show evidence of testing in this page then you will not get marks for any code that has not been tested.
 
 ## Song List App
