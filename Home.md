@@ -1,10 +1,8 @@
-Welcome to the Java-Apps wiki!
-
 # CW1 Assessment: Testing by Chi Ho Lau
 
 ## Introduction
 This wiki page can be copied and used as a template for the testing evidence required for the first CO452 Assessment 2022.
-Please make sure it has your name at the top, and alter any of the content below.
+Please make sure it has ypur name at the top, and alter any of the content below.
 Please remember if you do not show evidence of testing in this page then you will not get marks for any code that has not been tested.
 
 ## Song List App
@@ -20,8 +18,20 @@ The application has the following features:
 ## Testing
 Insert sufficient screen shots to illustrate that all the features work.
 
-### Main Menu and Add Song
-![Menu Screenshot](https://github.com/DerekPeacock/Friday13/blob/main/images/MenuScreenshot.png)
+### Main Menu
+![Main Menu Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/MainMenu.png)
+
+### Main Menu Print All Songs
+![Print All Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintAllSongs.png)
+
+### Add Song
+![Add Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/AddSong.png)
+
+### Delete Song
+![Delete Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/DeleteSong.png)
+
+### Print Top Songs
+![Print Top Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintTopSongs.png)
 
 ### Black Box Tests on Menu Choice
 
@@ -42,14 +52,21 @@ a value that is not a valid integer.
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
+| Add Song | title="Title"<br/>artist="Artist"<br/>plays=99999 | Song added |  |  |
 
 ### Black Box Tests on Remove Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
+| Remove Song | id = 3 | Song 3 removed |  |  |
+| Remove Song | id = 33 | Error Message |  |  |
 
 ### Black Box Tests on Print Songs
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
+| Print All | choice=3 | 10 Songs Printed |   |   |
+| Print Top Songs | plays = 1,000,000 | 2 Songs Printed |   |   |
+| Print Top Songs | plays = 0 | 10 Songs Printed |   |   |
+| Print Top Songs | plays = 1,000,000,000 | 0 Songs Printed |   |   |
 
 ## Evaluation
 The student should add five limitations or useful extensions that could be added to the application
@@ -59,3 +76,4 @@ The student should add five limitations or useful extensions that could be added
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
+
