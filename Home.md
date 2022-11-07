@@ -38,14 +38,14 @@ a value that is not a valid integer.
 
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Menu Choice | choice = 1 | Add Song Called | Add Song called | ok |
-| Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok |
-| Menu Choice | choice = 3 | Print All Song Called | Print All called | ok |
-| Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok |
-| Menu Choice | choice = 5 | Quit App | Quit App | ok |
-| Menu Choice | choice = 0 | Error Message | Error Message | and try again |
-| Menu Choice | choice = 6 | Error Message | Error Message | and try again |
-| Menu Choice | choice = "one" | Error Message | Error Message | and try again |
+| Menu Choice | choice = 1 | Add Song Called | Add Song Called | Valid |
+| Menu Choice | choice = 2 | Delete Song Called | Delete Song Called | Valid |
+| Menu Choice | choice = 3 | Print All Songs Called | Print All Songs Called | Valid |
+| Menu Choice | choice = 4 | Print Top Songs Called | Print Top Songs Pops Called | Valid |
+| Menu Choice | choice = 5 | Quit App | Quit App | Valid |
+| Menu Choice | choice = 0 | Invalid | Shows Menu Choose Option Again | Invalid |
+| Menu Choice | choice = 6 | Invalid | Shows Menu and Choose Option Again | Invalid |
+| Menu Choice | choice = "one" | Invalid | Message "That is not a valid integer number!" | Invalid |
 
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
