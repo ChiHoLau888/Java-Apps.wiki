@@ -1,9 +1,7 @@
 # CW1 Assessment: Testing by Chi Ho Lau
 
 ## Introduction
-This wiki page can be copied and used as a template for the testing evidence required for the first CO452 Assessment 2022.
-Please make sure it has ypur name at the top, and alter any of the content below.
-Please remember if you do not show evidence of testing in this page then you will not get marks for any code that has not been tested.
+This page will contain evidence of testing the program I have created. This will involve descriptions, screenshot, testing results in addition to an evaluation.
 
 ## Song List App
 This is a basic console application that will emulate the main features of a music streaming service such as Spotify or Apple Music. The basic application is able to store a list of song objects. Each song object can store the artist’s name, the song title and the current number of times the song has been played.  
@@ -16,22 +14,22 @@ The application has the following features:
 4. Print a list of songs over a given number of plays
 
 ## Testing
-Insert sufficient screen shots to illustrate that all the features work.
+Here are screenshots to illustrate that all the features work.
 
 ### Main Menu
-![Main Menu Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/MainMenu.png)
+![Main Menu Screenshot](https://github.com/ChiHoLau888/Java-Apps/blob/main/images/Programming%20Concepts%20(CW1)%20Screenshots/Main%20Menu.jpg)
 
 ### Main Menu Print All Songs
-![Print All Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintAllSongs.png)
+![Print All Songs Screenshot](https://github.com/ChiHoLau888/Java-Apps/blob/main/images/Programming%20Concepts%20(CW1)%20Screenshots/Main%20Menu%20Print%20All%20Songs.jpg)
 
 ### Add Song
-![Add Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/AddSong.png)
+![Add Song Screenshot](https://github.com/ChiHoLau888/Java-Apps/blob/main/images/Programming%20Concepts%20(CW1)%20Screenshots/Add%20Song.jpg)
 
 ### Delete Song
-![Delete Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/DeleteSong.png)
+![Delete Song Screenshot](https://github.com/ChiHoLau888/Java-Apps/blob/main/images/Programming%20Concepts%20(CW1)%20Screenshots/Delete%20Song.jpg)
 
 ### Print Top Songs
-![Print Top Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintTopSongs.png)
+![Print Top Songs Screenshot](https://github.com/ChiHoLau888/Java-Apps/blob/main/images/Programming%20Concepts%20(CW1)%20Screenshots/Print%20Top%20Songs.jpg)
 
 ### Black Box Tests on Menu Choice
 
