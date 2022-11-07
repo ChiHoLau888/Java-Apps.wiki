@@ -33,9 +33,6 @@ Here are screenshots to illustrate that all the features work.
 
 ### Black Box Tests on Menu Choice
 
-You need to test all the valid choices in the menu such as 1 to 5 and a values < 1 and > 5, and
-a value that is not a valid integer.
-
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
 | Menu Choice | choice = 1 | Add Song Called | Add Song Called | Valid |
@@ -50,13 +47,13 @@ a value that is not a valid integer.
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Add Song | title="Title"<br/>artist="Artist"<br/>plays=99999 | Song added |  |  |
+| Add Song | title="Radioactive"<br/>artist="Imagine Dragons"<br/>plays=625456321 | Song Added | Song Added to List | Valid |
 
 ### Black Box Tests on Remove Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Remove Song | id = 3 | Song 3 removed |  |  |
-| Remove Song | id = 33 | Error Message |  |  |
+| Remove Song | "Yummy" | "Yummy" Removed | "Yummy" Removed from List | Valid |
+| Remove Song | "111" | Invalid as not a song name listed | Shows Menu and Choose Option Again | Invalid |
 
 ### Black Box Tests on Print Songs
 | Test  | Data  | Expected Result | Actual Result | Comment |
