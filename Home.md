@@ -47,7 +47,7 @@ Here are screenshots to illustrate that all the features work.
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Add Song | title="Radioactive"<br/>artist="Imagine Dragons"<br/>plays=625456321 | Song Added | Song Added to List | Valid |
+| Add Song | title = "Radioactive"<br/>artist = "Imagine Dragons"<br/>plays = 625456321 | Song Added | Song Added to List | Valid |
 
 ### Black Box Tests on Remove Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
@@ -58,17 +58,21 @@ Here are screenshots to illustrate that all the features work.
 ### Black Box Tests on Print Songs
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Print All | choice=3 | 10 Songs Printed |   |   |
-| Print Top Songs | plays = 1,000,000 | 2 Songs Printed |   |   |
-| Print Top Songs | plays = 0 | 10 Songs Printed |   |   |
-| Print Top Songs | plays = 1,000,000,000 | 0 Songs Printed |   |   |
+| Print All Songs | choice = 3 | All Songs Printed | All Songs Printed | Valid |
+| Print Top Songs | plays = 10,000,000 | All Songs above 10,000,000 Plays Printed | All Songs above 10,000,000 Plays Printed | Valid |
+| Print Top Songs | plays = 0 | All Songs with at least 1 Play Printed | All Songs with at least 1 Play Printed | Valid |
+| Print Top Songs | plays = 8,000,000,000 | No Songs Printed | No Songs Printed | There are No Songs above this Play Count |
 
 ## Evaluation
-The student should add five limitations or useful extensions that could be added to the application
+After thorough testing of the program, everything works as expected. The application is able to:
+1. Add a new song to the list of songs
+2. Remove a new song from the list of songs
+3. Print a list of all the songs stored
+4. Print a list of songs over a given number of plays
 
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
-
+Things I would change or add to improve the program:  
+1. An improvement would be to add commas to the number of times played. This would make the figure easier to read for the user.
+2. A limitation to the program is that the data of the number of times played does not update live (this is not realistic and could be changed).
+3. Add the ability to sort songs by different categories. For example, "by artist".
+4. An additional choice on the main menu to print top 3 songs in the list. 
+5. An improvement could be a feature to enable the user to sort the list of songs in a specific order. For example, "by play count".
