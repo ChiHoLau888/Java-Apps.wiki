@@ -19,7 +19,7 @@ Here are screenshots to illustrate that all the features work.
 ### Main Menu
 ![Main Menu Screenshot](https://github.com/ChiHoLau888/Java-Apps/blob/main/images/Programming%20Concepts%20(CW1)%20Screenshots/Main%20Menu.jpg)
 
-### Main Menu Print All Songs
+### Print All Songs
 ![Print All Songs Screenshot](https://github.com/ChiHoLau888/Java-Apps/blob/main/images/Programming%20Concepts%20(CW1)%20Screenshots/Main%20Menu%20Print%20All%20Songs.jpg)
 
 ### Add Song
